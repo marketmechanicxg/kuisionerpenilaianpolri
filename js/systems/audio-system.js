@@ -14,7 +14,7 @@
 const playlist = [
   {
     id:        'song1',
-    title:     'I Like to Watch You Sleeping',
+    title:     'Id Like To Watch You Sleep',
     artist:    'Sal Priadi',
     file:      'music/song1.mp3',
     cover:     'assets/music-cover/song1.jpeg',
